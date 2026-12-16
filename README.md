@@ -156,7 +156,7 @@ flowchart LR
 | **BI-ready layer** | Normalised dimensions and facts | `data/bi_ready_csv/` |
 | **Analysis-ready layer** | Consolidated Employee 360 and Department 360 | `data/analysis_ready/` |
 | **Data quality** | Profiles and validation rules | `data/data_quality/` |
-| **BI assets** | Relationships, KPIs, DAX, theme and blueprints | `bi_assets/`, `docs/platforms/` |
+| **BI assets** | Relationships, KPIs, DAX, theme and blueprints | `bi_assets/`, `docs/bi/` |
 | **Case studies** | Advanced decision cases and evaluation standards | `docs/case_studies/` |
 | **Participant submissions** | Isolated solution workspace | `participant_submissions/` |
 | **Kaggle package** | Structured download and learning workspace | `packages/kaggle/` |
@@ -255,10 +255,10 @@ jupyter lab notebooks/Mokhles_HR_Analytics_EDA.ipynb
 - 🛡️ **[Main Branch Protection and Submission Governance](docs/governance/MAIN_BRANCH_PROTECTION.md)**
 - 🚀 **[v2.4.0 Release Notes — Runtime Compatibility & Deployment Readiness](RELEASE_NOTES_v2.4.0.md)**
 - 📘 **[Detailed Dataset Usage Guide — Why, How, Where and Calculations](docs/DATASET_USAGE_GUIDE.md)**
-- 🟨 [Power BI implementation](docs/platforms/power_bi_assets/)
-- 🟩 [Excel analytics](docs/platforms/excel_analytics/)
-- 🟦 [Looker Studio](docs/platforms/looker_studio/)
-- 🟪 [Tableau, Qlik and Metabase](docs/platforms/)
+- 🟨 [Power BI implementation](docs/bi/03_POWER_BI_IMPLEMENTATION_GUIDE.md)
+- 🟩 [Excel analytics](docs/bi/07_EXCEL_POWER_QUERY_GUIDE.md)
+- 🟦 [Looker Studio](docs/bi/04_LOOKER_STUDIO_IMPLEMENTATION_GUIDE.md)
+- 🟪 [Tableau, Qlik and Metabase](docs/bi/00_BI_START_HERE.md)
 - 📦 [Kaggle workspace guide](packages/kaggle/README.md)
 - 📖 [Project Wiki source](wiki/Home.md)
 
