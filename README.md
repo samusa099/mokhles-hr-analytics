@@ -35,6 +35,8 @@
   <a href="#-quick-start">Quick Start</a>
 </p>
 
+> **Built by Musa (Senior HR Associate, YSSE).** I designed the 15-table HR data model (803 documented fields), wrote the Python validation and EDA, and published the dataset on Kaggle.
+
 ---
 
 ## ✨ Overview
