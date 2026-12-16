@@ -10,8 +10,7 @@ on:
       - ".github/workflows/publish-release.yml"
   workflow_dispatch:
 
-permissions:
-  contents: write
+permissions: {}
 
 concurrency:
   group: publish-release-${{ github.repository }}
@@ -19,6 +18,8 @@ concurrency:
 
 jobs:
   publish:
+    permissions:
+      contents: write
     name: Publish validated release
     runs-on: ubuntu-24.04
     timeout-minutes: 10
